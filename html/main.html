@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Renthive - main</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/main.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+   <header class="main-header">
+  <div class="logo">Renthive</div>
+
+  <!-- Desktop Nav -->
+  <nav class="desktop-nav">
+    <a href="#">Home</a>
+    <a href="#">Listings</a>
+    <a href="/html/about.html">About</a>
+    <a href="#">Services</a>
+    <a href="/html/blog2.html">Blog</a>
+    <a href="/html/contact.html">Contact</a>
+    <a href="/html/front.html" class="login-btn">Logout</a>
+  </nav>
+
+  <!-- Hamburger -->
+  <div class="hamburger" id="hamburger">
+    <span></span>
+    <span></span>
+    <span></span>
+  </div>
+</header>
+
+<!-- Mobile Side Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#">Home</a>
+  <a href="#">Listings</a>
+  <a href="/html/about.html">About</a>
+  <a href="#">Services</a>
+  <a href="/html/blog2.html">Blog</a>
+  <a href="/html/contact.html">Contact</a>
+  <a href="/html/front.html" class="login-btn">Logout</a>
+</div>
+
+<div class="menu-overlay" id="menuOverlay"></div>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Find Your Dream Home</h1>
+      <p>Rent & Discover With Ease</p>
+      <div class="search-bar">
+        <select>
+          <option>Rent</option>
+          <option>Buy</option>
+        </select>
+        <input type="text" placeholder="Location">
+        <select>
+          <option>Property Type</option>
+          <option>Apartment</option>
+          <option>House</option>
+          <option>Studio</option>
+        </select>
+        <input type="text" placeholder="Price Range">
+        <button>Search</button>
+      </div>
+      <div class="hero-stats">
+        <span>10,000+ Verified Listings</span> | <span>500+ Trusted Landlords</span>
+      </div>
+    </div>
+    <div class="hero-image">
+      <img src="/image/lux1.jpg" alt="Featured Home">
+    </div>
+  </section>
+
+  <!-- FEATURED LISTINGS -->
+  <section class="featured">
+    <h2>Featured Listings</h2>
+    <div class="featured-listings">
+      <div class="listing-card">
+        <img src="/image/lux2.jpg" alt="Modern Villa">
+        <div class="tag">Luxury</div>
+        <div class="info">
+          <h3>$4,900 - Modern Villa</h3>
+          <p>Desauturd Hows</p>
+          <button>View Details</button>
+        </div>
+      </div>
+      <div class="listing-card">
+        <img src="/image/lux3.jpg" alt="Cozy Apartment">
+        <div class="tag">Cozy</div>
+        <div class="info">
+          <h3>$1,550 - Cozy Apartment</h3>
+          <p>Opge-Awive Diugs</p>
+          <button>View Details</button>
+        </div>
+      </div>
+      <div class="listing-card">
+        <img src="/image/lux3.jpg" alt="Luxury House">
+        <div class="tag">Luxury</div>
+        <div class="info">
+          <h3>$23,200 - Luxury House</h3>
+          <p>Oparolo'd Dâge</p>
+          <button>View Details</button>
+        </div>
+      </div>
+      <div class="listing-card">
+        <img src="/image/lux4.jpg" alt="Secure Home">
+        <div class="tag">Secure</div>
+        <div class="info">
+          <h3>$25,000 - Secure Home</h3>
+          <p>Blakerry</p>
+          <button>View Details</button>
+        </div>
+      </div>
+      <div class="listing-card">
+        <img src="/image/lux3.jpg" alt="Secure Home">
+        <div class="tag">Secure</div>
+        <div class="info">
+          <h3>$25,000 - Secure Home</h3>
+          <p>Blakerry</p>
+          <button>View Details</button>
+        </div>
+      </div>
+      <div class="listing-card">
+        <img src="/image/lux4.jpg" alt="Secure Home">
+        <div class="tag">Primary</div>
+        <div class="info">
+          <h3>$28,000 - Secure Home</h3>
+          <p>Blakerry</p>
+          <button>View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATEGORIES -->
+  <section class="categories-section">
+    <h2>Categories</h2>
+    <div class="categories">
+      <div class="category-card">
+        <img src="/image/apartment.png" alt="Apartment Icon">
+        <span>Apartments</span>
+      </div>
+      <div class="category-card">
+        <img src="/image/home.png" alt="Villa Icon">
+        <span>Villas / Houses</span>
+      </div>
+      <div class="category-card">
+        <img src="/image/camera.png" alt="Studio Icon">
+        <span>Studios</span>
+      </div>
+      <div class="category-card">
+        <img src="/image/meeting.png" alt="Shared Room Icon">
+        <span>Shared Rooms</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- BENEFITS -->
+  <section class="benefits-section">
+    <h2>Why Choose Us</h2>
+    <div class="benefits">
+      <div class="benefit-card">
+        <img src="/image/apartment.png" alt="Verified Icon" class="icon">
+        <h3>Verified Listings</h3>
+        <p>Every listing is checked for authenticity so you can rent with confidence.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="/image/love.png" alt="Trusted Icon" class="icon">
+        <h3>Trusted Landlords</h3>
+        <p>Work with reputable landlords to ensure smooth rental experiences.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="/image/bus-station.png" alt="Easy Booking Icon" class="icon">
+        <h3>Easy Booking</h3>
+        <p>Quickly book your favorite properties with our simple interface.</p>
+      </div>
+      <div class="benefit-card">
+        <img src="/image/camera.png" alt="Secure Payments Icon" class="icon">
+        <h3>Secure Payments</h3>
+        <p>Safe and encrypted transactions for every rental payment.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED AGENTS -->
+   <section class="agents-section">
+  <h2>Meet Our Agents</h2>
+
+  <div class="agents-grid">
+
+    <div class="agent-card">
+      <img src="/image/av1.jpg" alt="Agent 1">
+      <h3>Sarah Johnson</h3>
+      <p>Luxury Specialist</p>
+
+      <div class="agent-socials">
+        <a href="mailto:sarah@example.com">
+          <img src="/icons/gmail.png" alt="Email">
+        </a>
+        <a href="https://wa.me/1234567890" target="_blank">
+          <img src="/icons/whatsapp.png" alt="WhatsApp">
+        </a>
+        <a href="#" target="_blank">
+          <img src="/icons/instagram.png" alt="Instagram">
+        </a>
+      </div>
+    </div>
+    <div class="agent-card">
+      <img src="/image/av2.jpg" alt="Agent 2">
+      <h3>David Lee</h3>
+      <p>Urban Rentals Expert</p>
+      <div class="agent-socials">
+        <a href="tel:+1234567891"><img src="/icons/phone-call.png"></a>
+        <a href="mailto:david@example.com"><img src="/icons/gmail.png"></a>
+        <a href="https://wa.me/1234567891"><img src="/icons/whatsapp.png"></a>
+      </div>
+    </div>
+    <div class="agent-card">
+      <img src="/image/av3.jpg" alt="Agent 3">
+      <h3>Emma Brown</h3>
+      <p>Studio & Apartments</p>
+
+      <div class="agent-socials">
+        <a href="mailto:emma@example.com"><img src="/icons/gmail.png"></a>
+        <a href="#"><img src="/icons/instagram.png"></a>
+      </div>
+    </div>
+
+    <div class="agent-card">
+      <img src="/image/av4.jpg" alt="Agent 4">
+      <h3>Michael Smith</h3>
+      <p>Houses & Villas</p>
+
+      <div class="agent-socials">
+        <a href="tel:+1234567892"><img src="/icons/phone-call.png"></a>
+        <a href="#"><img src="/icons/instagram.png"></a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- MAP SECTION -->
+   <!-- MAP SECTION -->
+<section class="map-section">
+  <h2>Explore Properties on Map</h2>
+  <div class="map-container">
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m12!1m8!1m3!1d31776952.28333655!2d-106.346771!3d56.130366!3m2!1i1024!2i768!4f13.1!2m1!1scanada!5e0!3m2!1sen!2sca!4v1702283523450!5m2!1sen!2sca"
+      width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+  </div>
+</section>
+
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials-section">
+    <h2>What Our Users Say</h2>
+    <div class="testimonials-slider">
+      <div class="testimonial-card">
+        <img src="/image/av2.jpg" alt="User 1">
+        <p class="quote">“Renthive made finding my dream apartment effortless and secure. Highly recommend!”</p>
+        <div class="rating">
+          <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star">☆</span>
+        </div>
+        <strong>- John Doe</strong>
+      </div>
+      <div class="testimonial-card">
+        <img src="/image/av1.jpg" alt="User 2">
+        <p class="quote">“Great platform with verified listings. I found a house in just a week!”</p>
+        <div class="rating">
+          <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+        </div>
+        <strong>- Jane Smith</strong>
+      </div>
+      <div class="testimonial-card">
+        <img src="/image/av4.jpg" alt="User 3">
+        <p class="quote">“Easy booking, trustworthy landlords, and a smooth experience overall.”</p>
+        <div class="rating">
+          <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star">☆</span><span class="star">☆</span>
+        </div>
+        <strong>- Michael Lee</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div>
+      Are you a landlord? Post your property now! <br>
+      Or are you looking to rent? Browse listings today!
+    </div>
+    <div class="cta-buttons">
+      <button>Post a Listing</button>
+      <button>Browse Rentals</button>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-container">
+      <div class="footer-section">
+        <h3>Renthive</h3>
+        <p>Helping you find your dream home with ease.</p>
+        <div class="newsletter">
+          <input type="email" placeholder="Subscribe for updates">
+          <button>Subscribe</button>
+        </div>
+      </div>
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <a href="#">Home</a>
+        <a href="#">Listings</a>
+        <a href="/html/about.html">About</a>
+        <a href="#">Services</a>
+        <a href="/html/blog2.html">Blog</a>
+        <a href="/html/contact.html">Contact</a>
+      </div>
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p>Email: info@renthive.com</p>
+        <p>Phone: +123 456 7890</p>
+        <div class="social-links">
+          <a href="#">Facebook</a>
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2025 Renthive. All rights reserved.
+    </div>
+  </footer>
+  <script src="/javascript/menu.js"></script>
+</body>
+</html>

@@ -1,0 +1,241 @@
+    /* Base Styles */
+    body {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        margin: 0;
+        padding: 0;
+        background-color: #f5f8ff;
+        color: #1a1a1a;
+    }
+
+    a {
+        text-decoration: none;
+        color: #1a73e8;
+    }
+
+    /* Header */
+    .Top-bar {
+    width: 100%;
+    padding: 18px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #1e3a8a;
+    color: #fff;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    }
+
+    
+.logo {
+    font-size: 26px;
+    font-weight: 700;
+}
+
+.logo span {
+    color: #bcd0ff;
+}
+
+.nav-bar a {
+    color: #fff;
+    margin-left: 22px;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.2s ease;
+}
+
+.nav-bar a:hover,
+.nav-bar a.active {
+    opacity: 0.85;
+    border-bottom: 2px solid #fff;
+    padding-bottom: 3px;
+}
+
+    header h1 {
+        margin: 0;
+        font-size: 24px;
+    }
+
+    nav a {
+        margin-left: 20px;
+        font-weight: 500;
+    }
+
+    /* Hero Section */
+    .hero {
+        text-align: center;
+        padding: 60px 20px;
+        background: linear-gradient(to right, #1a73e8, #4a90e2);
+        color: white;
+    }
+
+    .hero h2 {
+        font-size: 36px;
+        margin-bottom: 15px;
+    }
+
+    .hero p {
+        font-size: 18px;
+    }
+
+    /* Blog Container */
+    .blog-container {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        max-width: 1200px;
+        margin: 40px auto;
+        padding: 0 20px;
+        gap: 20px;
+    }
+
+    /* Individual Blog Card */
+    .blog-card {
+        background-color: white;
+        border-radius: 8px;
+        box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+        width: 100%;
+        max-width: 350px;
+        padding: 20px;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .blog-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    }
+
+    .blog-card h3 {
+        margin-top: 0;
+        color: #1a73e8;
+    }
+
+    .blog-card p {
+        flex-grow: 1;
+        margin-bottom: 20px;
+    }
+
+    .read-more-btn {
+        background-color: #1a73e8;
+        color: white;
+        border: none;
+        padding: 10px 15px;
+        border-radius: 4px;
+        cursor: pointer;
+        font-weight: 500;
+        transition: background 0.2s;
+        align-self: flex-start;
+    }
+
+    .read-more-btn:hover {
+        background-color: #155ab6;
+    }
+
+    /* Footer */
+    footer {
+        background-color: #1a73e8;
+        color: white;
+        text-align: center;
+        padding: 20px;
+        margin-top: 40px;
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .blog-container {
+            flex-direction: column;
+            align-items: center;
+        }
+    }/* Desktop nav */
+.nav-bar {
+    display: flex;
+    gap: 25px;
+}
+
+.Top-bar {
+    position: relative;
+    z-index: 1000;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background: #0f172a; /* dark header */
+    color: #fff;
+}
+
+/* Hamburger */
+.hamburger {
+    display: none;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 6px;
+    cursor: pointer;
+    z-index: 1100;
+
+    width: 45px;       
+    height: 40px;      
+    padding: 5px;      
+    background: rgba(255,255,255,0.1); 
+    border-radius: 6px; 
+    position: fixed; 
+    right: 20px; 
+    top: 20px;
+    z-index: 1000; 
+}
+
+.hamburger span {
+    width: 30px;       /* make bars longer so they’re visible */
+    height: 4px;       /* thicker for visibility */
+    background: #fff;
+    border-radius: 3px;
+}
+
+/* Mobile Side Menu */
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+
+    .nav-bar {
+        position: fixed;
+        top: 0;
+        right: -260px;
+        width: 260px;
+        height: 100vh;
+        background: #0f172a;
+        flex-direction: column;
+        padding-top: 80px;
+        gap: 20px;
+        transition: right 0.3s ease;
+        z-index: 1000;
+    }
+
+    .nav-bar a {
+        color: #fff;
+        padding: 12px 20px;
+        text-align: left;
+        font-size: 1rem;
+        text-decoration: none;
+    }
+
+    .nav-bar.show {
+        right: 0;
+    }
+
+    .overlay {
+        position: fixed;
+        inset: 0;
+        background: rgba(0,0,0,0.4);
+        display: none;
+        z-index: 900;
+    }
+
+    .overlay.show {
+        display: block;
+    }
+}

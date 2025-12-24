@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RENTHIVE</title>
+<link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+
+<div class="login-container">
+  <h2>RENTHIVE LOGIN!</h2>
+
+  <form id="loginForm">
+    <div class="input-group">
+      <label>Username</label>
+      <input type="text" placeholder="Your username" required>
+    </div>
+    <div class="input-group">
+      <label>Email or Mobile</label>
+      <input type="text" placeholder="example@gmail.com" required>
+    </div>
+    <div class="input-group">
+      <label>Password</label>
+      <input type="password" placeholder="••••••" minlength="5" required>
+    </div>
+
+    <div class="input-group">
+      <label>OTP</label>
+      <div class="otp-container">
+        <input type="text" id="otpInput" maxlength="4" placeholder="Enter OTP" required>
+        <button type="button" id="getOtpBtn">Get OTP</button>
+      </div>
+    </div>
+
+    <p class="reset-password"><a href="rset.html">Forgot password?</a></p>
+
+    <button type="submit" id="loginBtn" class="login-btn">
+      <div class="spinner" id="spinner"></div>
+      <span>Login</span>
+    </button>
+  </form>
+
+  <p class="signup-link">Not registered? <a href="/html/signup.html">Sign up</a></p>
+</div>
+<script src="/javascript/login.js"></script>
+</body>
+</html>
